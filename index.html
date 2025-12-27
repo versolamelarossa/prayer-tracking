@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prayer Tracking - Islamic Worship Tracker. 100% Offline & Private.">
+    <title>Prayer Tracking - Islamic Worship Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #2B7A78 0%, #3AAFA9 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .features {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .feature {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        
+        .feature-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            background: white;
+            color: #2B7A78;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        .button-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .privacy-link {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .privacy-link a {
+            color: white;
+            text-decoration: underline;
+            font-size: 1.1em;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 60px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .subtitle {
+                font-size: 1.2em;
+            }
+            
+            .features {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🕌</div>
+        <h1>Prayer Tracking</h1>
+        <p class="subtitle">Islamic Worship Tracker - 100% Offline & Private</p>
+        
+        <div class="features">
+            <h2>✨ Features</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-icon">🕋</div>
+                    <h3>5 Daily Prayers</h3>
+                    <p>Track salah with qada counters</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Fasting</h3>
+                    <p>Ramadan, qada & nafl</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📖</div>
+                    <h3>Quran</h3>
+                    <p>Track pages, juz, surah</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Zakat</h3>
+                    <p>Track charity giving</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📿</div>
+                    <h3>Dhikr</h3>
+                    <p>Tasbih & remembrance</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Private</h3>
+                    <p>100% offline, no tracking</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px; padding: 20px; background: rgba(255,255,255,0.1); border-radius: 10px;">
+                <h3>🌍 9 Languages Supported</h3>
+                <p>Turkish • English • Arabic • Spanish • Italian • Chinese • Japanese • Korean • Indonesian</p>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <a href="#" class="button">
+                <span>🍎</span>
+                <span>Download on App Store</span>
+            </a>
+            <a href="#" class="button">
+                <span>🤖</span>
+                <span>Get it on Google Play</span>
+            </a>
+            <a href="https://github.com/versolamelarossa/prayer-tracking" class="button button-secondary" target="_blank">
+                <span>📦</span>
+                <span>View on GitHub</span>
+            </a>
+        </div>
+        
+        <div class="privacy-link">
+            <h3>🔐 Your Privacy Matters</h3>
+            <p>We collect ZERO data. Everything stays on your device.</p>
+            <p style="margin-top: 10px;">
+                <a href="privacy.html">Read Our Privacy Policy →</a>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>Made with ❤️ for the Muslim community</p>
+            <p style="margin-top: 10px;">تَقَبَّلَ اللهُ مِنَّا وَمِنكُم</p>
+            <p style="margin-top: 10px;">© 2024 Prayer Tracking</p>
+        </div>
+    </div>
+</body>
+</html>
+
